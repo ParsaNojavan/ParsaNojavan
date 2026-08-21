@@ -82,7 +82,7 @@ Founder & Ceo Of Develop Era</samp></h3><a id="user-content-hey-i-am-aslan-im-a-
   <br>
 </p>
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=ParsaNojavan&theme=onedark)](https://github.com/ParsaNojavan/github-profile-trophy)
+![trophy](https://hacked-github-stat-trophies.vercel.app/?username=parsanojavan&theme=onedark&column=11)
 
 
 

@@ -134,7 +134,7 @@ class Person{
 
 int main() {
 	enum Gender myGender = Male;
-	Person Parsa("Parsa","Nojavan",19,myGender);
+	Person Parsa("Parsa","Nojavan",20,myGender);
 	Parsa.Introduce();
 	return 0;
 }

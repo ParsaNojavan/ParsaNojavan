@@ -65,8 +65,9 @@ Founder & Ceo Of Develop Era</samp></h3><a id="user-content-hey-i-am-aslan-im-a-
 <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
 <img alt="MQTT" src="https://img.shields.io/badge/MQTT-%2320232a.svg?style=for-the-badge&logo=mqtt&logoColor=%2366FFE3" />
 <img alt="Bash" src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-
-
+<img alt="STM32" src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
+<img alt="PlatformIO" src="https://img.shields.io/badge/PlatformIO-%23F6821F.svg?style=for-the-badge&logo=platformio&logoColor=white" />
+<img alt="ST-Link V2" src="https://img.shields.io/badge/ST--Link_V2-00599C?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
 
   <br>
    <b>Socials</b>
